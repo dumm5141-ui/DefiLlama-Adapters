@@ -14,3 +14,7 @@ Tracking only; never merge this branch or base contribution PRs on it.
 
 ## Log
 - 2026-12-04: Upstream parent verified; tracking initialized. No new contribution submitted.
+
+## 2026-12-04 — initial screening
+- Initial open-issue scan returned maintainer-created #19016 (Hatom bridge TVL), #17720 (Soso index TVL) and #10566 (whitelabeled protocols). Check timelines, competing PRs and live-data validation requirements; no issue selected.
+- No implementation or PR submitted; initial scan only.
