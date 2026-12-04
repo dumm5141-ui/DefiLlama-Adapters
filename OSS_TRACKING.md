@@ -22,3 +22,9 @@ Tracking only; never merge this branch or base contribution PRs on it.
 ## 2026-12-04 — revised workflow
 - User removed the maintainer-authorship eligibility restriction; all issue authors may qualify. Repository-specific approval, no duplicate/claimed work, independent PR base, tests and CI gates remain unchanged.
 - The hourly schedule is read-only PR status notification; no repository writes, implementation, CI triggers, reviews or tracking updates from the schedule. Implementation, validation and PR creation are separate interactive work.
+
+## 2026-12-04 — cycle 73: issue timeline screening
+- #21165 Movement discrepancy: reporter and another contributor report successful Avalon adapter execution and inconsistent API aggregation/alias mapping; no isolated adapter defect established. Do not rename chain keys blindly.
+- #19073 Mezo: existing #19133/#20007/#21641 cover proposed or separate missing liquidity sources; avoid bridge double-counting. No independent missing asset established.
+- #19689 Felix: contributor reports #19905 fixes missing vaults; maintainer states felix-vanilla was removed to avoid duplicate asset tracking and remaining discrepancy is under investigation. Do not restore it speculatively.
+- No new implementation or PR. Continue rotation through other organizations.
