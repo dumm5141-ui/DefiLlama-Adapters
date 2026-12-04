@@ -28,3 +28,6 @@ Tracking only; never merge this branch or base contribution PRs on it.
 - #19073 Mezo: existing #19133/#20007/#21641 cover proposed or separate missing liquidity sources; avoid bridge double-counting. No independent missing asset established.
 - #19689 Felix: contributor reports #19905 fixes missing vaults; maintainer states felix-vanilla was removed to avoid duplicate asset tracking and remaining discrepancy is under investigation. Do not restore it speculatively.
 - No new implementation or PR. Continue rotation through other organizations.
+
+## 2026-12-04 — cycle 80
+- Cycle 80: 24 unassigned open issue listings screened. #22484 source projects/treasury/frankencoin.js uses treasuryExports with full own-token balance and explicitly describes inclusion of minter reserves. Reporter and another commenter offered implementation conditional on maintainer methodology approval; excluded despite no exact-number matching PR. Reported block 26536375 numbers not independently queried by this agent. #17720, #19016, #19073, #19689 have related PRs; not eligible without deeper status/methodology checks. README requires chain-derived values and node test.js, no lockfile changes. No adapter edits or PRs. Optics #1603 open, 14 successful checks, macOS in progress, sample skipped; schedule unchanged.
